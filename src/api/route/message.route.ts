@@ -1,5 +1,8 @@
+// module import
 import express, {Request, Response} from 'express';
+// middleware import
 import checkBodyMiddleware from '../middleware/checkBody.middleware';
+// interface import
 import {addMessageController} from '../../controller/message/addMessage/addMessage.controller.interface';
 
 const router = express.Router();
