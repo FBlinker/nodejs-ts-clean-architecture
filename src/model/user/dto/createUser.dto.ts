@@ -1,20 +1,13 @@
+import { Expose } from 'class-transformer';
+
 /*
  * create a new user dto
  */
-
-// interface
-export interface ICreateUserDTO {
+export class CreateUserDto {
+  @Expose()
   id: number;
+  @Expose()
+  name: string;
+  @Expose()
   email: string;
-}
-
-// class
-export class CreateUserDTO implements ICreateUserDTO {
-  id: number;
-  email: string;
-
-  constructor(id: number, email: string) {
-    this.id = id;
-    this.email = email;
-  }
 }
